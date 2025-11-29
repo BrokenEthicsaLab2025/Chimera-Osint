@@ -1,0 +1,13 @@
+#!/bin/bash
+# CHIMERA-OSINT Main Launcher
+
+REPO_DIR="/opt/chimera-osint"
+VENV_DIR="$REPO_DIR/chimera-env"
+
+# Activate virtual environment if it exists
+if [ -f "$VENV_DIR/bin/activate" ]; then
+    source "$VENV_DIR/bin/activate"
+fi
+
+# Launch main menu
+exec "$REPO_DIR/menu/main_menu.sh"
